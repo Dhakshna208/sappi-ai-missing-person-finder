@@ -1,0 +1,6 @@
+{
+    "ignore": [
+        "uploads/*",
+        "models/face-models/*"
+    ]
+}
